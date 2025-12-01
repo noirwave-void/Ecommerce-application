@@ -1,0 +1,3 @@
+[Mon Dec 01 11:14:33 2025] User: Guest - Action: New User Registered
+[Mon Dec 01 11:14:43 2025] User: nehul_13 - Action: User Logged In
+[Mon Dec 01 11:15:21 2025] User: nehul_13 - Action: User Checkout Completed
